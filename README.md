@@ -24,6 +24,12 @@ The final result looks like this:
 ![HP 66332A inside](images/inside.jpg)
 ![HP 66332A inside 2](images/inside_2.jpg)
 
+
+Soon coming
+-----
+
+Firmware for the 66332A and 663xB that will allow transparent use of the polarity relay, by setting negative voltages, be it via the front menu, the knob or SCPI commands. Voltage read will be signed as well.
+
 Board behaviour
 -----
 This board keeps the sense lines functional, and I have not seen an impact on accuracy.
